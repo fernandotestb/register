@@ -1,0 +1,9 @@
+{
+    "owner": {
+        "username": "fernandotestb",
+        "email": ""
+    },
+    "records": {
+        "CNAME": "dkim.sendersrv.com"
+    }
+}
